@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting · Envire user guide</title>
+<meta name="description" content="Common Envire problems and how to fix them.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+  <nav id="site-nav" aria-label="Guide"><noscript><a href="index.html">Envire user guide</a></noscript></nav>
+  <main>
+    <h1>Troubleshooting</h1>
+    <p class="lede">Most problems come from an expired session, a missing piece of event data, or a file Envire cannot read.</p>
+
+    <h2 id="signing-in">Signing in</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Problem</th><th>Likely cause</th><th>Fix</th></tr></thead>
+      <tbody>
+        <tr><td>You are sent back to the login page</td><td>Your session ended after about 55 minutes</td><td>Sign in again</td></tr>
+        <tr><td>The invitation or reset link does not work</td><td>Invitation links expire after 7 days, reset links after 24 hours, and each works once</td><td>Use the button on the page, or <a href="account.html#forgot-password">I forgot my password</a>, to get a new link</td></tr>
+        <tr><td>No venue menu at the top right</td><td>Your company has a single venue</td><td>None needed</td></tr>
+        <tr><td>No admin menu items</td><td>Your account has the Standard (STD) role</td><td>Ask an Envire administrator</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="uploading">Uploading data</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Problem</th><th>Likely cause</th><th>Fix</th></tr></thead>
+      <tbody>
+        <tr><td>“Unsupported upload file type”</td><td>The file is not CSV, XLS, XLSX, PDF, TXT, JPG or PNG</td><td>Save the file in a supported format</td></tr>
+        <tr><td>An upload is rejected as too large</td><td>A file is over 15 MB, or more than 10 files were selected</td><td>Split the file or upload in smaller batches</td></tr>
+        <tr><td>A meter is missing from the upload window</td><td>The meter was added but <strong>Save Provider</strong> was not clicked</td><td>Add the meter again and <a href="venue-setup.html#add-meters">save the provider</a></td></tr>
+        <tr><td>An invoice line was not imported</td><td>The line has no valid meter for its utility</td><td>Open the invoice in <strong>Uploads</strong>, pick the meter, and click <strong>Apply Selection</strong> (<a href="utility-data.html#correct-invoice">steps</a>)</td></tr>
+        <tr><td>Uploaded data is not where you expected</td><td>The mapping put values in the wrong fields</td><td><a href="utility-data.html#fix-mapping">Correct the column mapping</a> in <strong>Uploads</strong></td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="charts-and-events">Charts and events</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Problem</th><th>Likely cause</th><th>Fix</th></tr></thead>
+      <tbody>
+        <tr><td>Warning triangle on a Dashboard chart</td><td>No data exists for that utility in either selected year</td><td>Upload statements, or choose different years</td></tr>
+        <tr><td>An event stays Pending</td><td>Attendees or utility data for its dates are missing</td><td>Hover over the status to see what is missing, add it, then click <strong>Refresh ↻</strong></td></tr>
+        <tr><td>Cost charts are empty</td><td>The provider has no cost per unit</td><td><a href="venue-setup.html#add-provider">Edit the provider</a> and enter its cost</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="contact">Still stuck?</h2>
+    <p>Contact your Envire administrator with the page, the time it happened and any error message shown.</p>
+
+    <footer>Envire user guide · Last updated December 2026</footer>
+  </main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

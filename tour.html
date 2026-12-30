@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tour of Envire · Envire user guide</title>
+<meta name="description" content="What each page of Envire shows: Dashboard, Events, report statuses, Metrics, Spaces and Uploads.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+  <nav id="site-nav" aria-label="Guide"><noscript><a href="index.html">Envire user guide</a></noscript></nav>
+  <main>
+    <h1>Tour of Envire</h1>
+    <p class="lede">Every page shares the same frame: the side menu on the left, the page title at the top, and the venue name and your account menu at the top right.</p>
+
+    <h2 id="at-a-glance">At a glance</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Area</th><th>Where to find it</th><th>What it is for</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#dashboard">Dashboard</a></td><td>Envire logo, top of the side menu</td><td>Monthly usage or cost for the active venue, two years side by side</td></tr>
+        <tr><td><a href="#events">Events</a></td><td>Side menu → <strong>Events</strong></td><td>List, add and edit events; generate reports</td></tr>
+        <tr><td><a href="#metrics">Metrics</a></td><td>Side menu → <strong>Metrics</strong></td><td>Daily usage per utility; upload statements; download CSV</td></tr>
+        <tr><td><a href="#spaces">Spaces</a></td><td>Side menu → <strong>Spaces</strong></td><td>Venues, buildings, spaces, providers and meters</td></tr>
+        <tr><td><a href="#uploads">Uploads</a></td><td>Side menu → <strong>Uploads</strong></td><td>History of every file uploaded; fix invoice lines and column mappings</td></tr>
+        <tr><td>Account menu</td><td>Your first name, top right</td><td>Change password, log out; admin tools for administrators</td></tr>
+      </tbody>
+    </table></div>
+    <p>On phones and narrow screens the side menu moves to a tab bar along the bottom of the screen.</p>
+
+    <h2 id="dashboard">Dashboard</h2>
+    <p>The Dashboard shows the active venue's <strong>monthly</strong> electricity (kWh), gas (therms), water (gallons) and waste, one chart per utility. It stays empty until you <a href="utility-data.html">upload utility data</a>.</p>
+    <ul>
+      <li><strong>Utility Usage / Utility Cost</strong> switches the charts between consumption and spend.</li>
+      <li><strong>Years to compare</strong> picks two years to plot side by side.</li>
+      <li><strong>YtoY</strong> shows the year-over-year change, counting only months that have data in both years.</li>
+      <li>A warning triangle beside a chart title means no data exists for that utility in either selected year.</li>
+    </ul>
+    <figure><button type="button"><img src="images/dashboard-with-data.png" alt="Dashboard with a year of electricity data" loading="lazy"></button><figcaption>Dashboard with a year of electricity data</figcaption></figure>
+
+    <h2 id="events">Events</h2>
+    <p>The Events page lists every event at the active venue with its move-in and move-out dates, building, electricity, gas, water and waste totals, and report status.</p>
+    <ul>
+      <li>Search by event name, or filter by <strong>Building</strong>, <strong>Report status</strong>, <strong>Year</strong> and a <strong>From / To</strong> month range.</li>
+      <li>Click any column heading to sort by it.</li>
+      <li><strong>Refresh ↻</strong> recalculates metrics and report statuses for all events.</li>
+      <li><strong>Select</strong> turns on checkboxes for deleting several events at once.</li>
+      <li><strong>Add Event</strong> and <strong>Upload Events</strong> add events one at a time or from a spreadsheet.</li>
+    </ul>
+    <p>Click an event's name to open its detail page, which shows its dates, venue and spaces, contacts, attendees, waste filters, report status, report due date, notes and an <strong>Activity Log</strong> for team comments. See <a href="events.html">Events and reports</a> for step-by-step tasks.</p>
+
+    <h3 id="report-statuses">Report statuses</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Status</th><th>Meaning</th><th>What to do</th></tr></thead>
+      <tbody>
+        <tr><td>Pending Attendees</td><td>The attendee count is missing</td><td>Edit the event and add <strong># of attendees</strong></td></tr>
+        <tr><td>Pending (metrics)</td><td>Utility data does not yet cover the event dates</td><td>Upload statements for the missing period</td></tr>
+        <tr><td>Pending Electric / Gas / Energy / Event</td><td>Specific data is still missing</td><td>Upload the named utility's data, or complete the event</td></tr>
+        <tr><td>Ready</td><td>All data is in; the report can be generated</td><td>Generate and send the report</td></tr>
+        <tr><td>Sent</td><td>The report has been sent to the organizer</td><td>None</td></tr>
+        <tr><td>Overdue</td><td>The report due date has passed without the report being sent</td><td>Complete the missing data and send the report</td></tr>
+      </tbody>
+    </table></div>
+    <p>Hover over the status on an event's page to see exactly what is missing.</p>
+
+    <h2 id="metrics">Metrics</h2>
+    <p>Metrics shows <strong>daily</strong> usage for one utility at a time. Choose <strong>Electricity</strong>, <strong>Gas</strong>, <strong>Water</strong> or <strong>Waste</strong>, then narrow by <strong>Providers</strong>, <strong>Buildings</strong>, <strong>Months</strong>, <strong>Years</strong> and <strong>Meters</strong>. From here you can <a href="utility-data.html">Upload Statements</a> and <a href="utility-data.html#download-csv">Download CSV</a> of the data shown.</p>
+    <figure><button type="button"><img src="images/metrics-with-data.png" alt="Metrics page showing daily electricity data" loading="lazy"></button><figcaption>Metrics page showing daily electricity data</figcaption></figure>
+
+    <h2 id="spaces">Spaces</h2>
+    <p>Spaces lists your venues. Open a venue to see its image and five tabs: <strong>Spaces</strong> (buildings and the spaces inside them, with their areas) plus one tab per utility listing its providers and meters. Click the pencil icon to edit the venue. See <a href="venue-setup.html">Set up your venue</a>.</p>
+
+    <h2 id="uploads">Uploads</h2>
+    <p>Uploads is the history of every file sent to Envire: spaces, events and metrics for each utility. Each row shows the data type, processing status, filename, destination, meters and upload time. Use <strong>Filter by upload type</strong> to narrow the list.</p>
+    <p>Each row has these actions:</p>
+    <ul>
+      <li><strong>Download file</strong> (download icon): the original file.</li>
+      <li><strong>View parsed invoice info</strong> (eye icon): <a href="utility-data.html#correct-invoice">review and correct a PDF invoice</a>.</li>
+      <li><strong>Edit source column mapping</strong> (table icon): <a href="utility-data.html#fix-mapping">fix how a spreadsheet's columns were read</a>.</li>
+      <li><strong>Delete upload</strong> (trash icon). To delete several, tick them and click <strong>Delete selected</strong>.</li>
+    </ul>
+
+    <footer>Envire user guide · Last updated December 2026</footer>
+  </main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

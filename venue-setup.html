@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up your venue · Envire user guide</title>
+<meta name="description" content="Add a venue, its buildings and spaces, utility providers and meters in Envire.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+  <nav id="site-nav" aria-label="Guide"><noscript><a href="index.html">Envire user guide</a></noscript></nav>
+  <main>
+    <h1>Set up your venue</h1>
+    <p class="lede">Work through these sections in order: venue, buildings, spaces, providers, then meters. Once the meters exist you can <a href="utility-data.html">add utility data</a>.</p>
+
+    <!-- ===== Venue ===== -->
+    <h2 id="add-venue">Add a new venue to your organization</h2>
+    <ol>
+      <li>Go to the <strong>Spaces</strong> tab.</li>
+      <li>Click the <strong>Add new +</strong> venue button.</li>
+    </ol>
+    <figure><button type="button"><img src="images/add-venue-button.png" alt="Spaces page: the Add new + button" loading="lazy"></button><figcaption>Spaces page: the Add new + button</figcaption></figure>
+    <ol>
+      <li>Enter the venue details:
+        <ol>
+          <li><strong>Name</strong> (required).</li>
+          <li><strong>Sustainability details</strong> (optional): venue-wide sustainability measures, such as LED lighting or low-flow fixtures, that you want listed on your event sustainability reports. Up to 300 characters.</li>
+        </ol>
+      </li>
+      <li>Click <strong>Save Venue</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/new-venue-form.png" alt="New venue form" loading="lazy"></button><figcaption>New venue form</figcaption></figure>
+    <p>When the venue is created, Envire opens its <strong>Edit Venue</strong> page, where you add buildings and providers.</p>
+
+    <h3 id="open-edit-venue">Open a venue's Edit Venue page</h3>
+    <p>Several steps below start from the Edit Venue page. To get back to it later:</p>
+    <ol>
+      <li>Go to <strong>Spaces</strong> and open your venue, then click the pencil icon next to its name.</li>
+    </ol>
+    <figure><button type="button"><img src="images/edit-venue-pencil.png" alt="Venue page: the pencil icon opens Edit Venue" loading="lazy"></button><figcaption>Venue page: the pencil icon opens Edit Venue</figcaption></figure>
+
+    <h3 id="venue-details">Change venue details and filtered utilities</h3>
+    <ol>
+      <li><a href="#open-edit-venue">Open the Edit Venue page</a>.</li>
+      <li>Update the <strong>Venue name</strong> and <strong>Venue-wide sustainability details</strong>.</li>
+      <li>Under <strong>Filtered Utilities</strong>, tick the waste streams to include in statistics. New events use these as their default waste filters.</li>
+      <li>Click <strong>Save</strong>.</li>
+    </ol>
+
+    <!-- ===== Building ===== -->
+    <h2 id="add-building">Add a building</h2>
+    <ol>
+      <li>On the Edit Venue page, click <strong>Add Building +</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/add-building-button.png" alt="Edit Venue page: the Add Building + button" loading="lazy"></button><figcaption>Edit Venue page: the Add Building + button</figcaption></figure>
+    <p>The <strong>New Building</strong> page opens.</p>
+    <ol>
+      <li>Enter the building details:
+        <ol>
+          <li><strong>Name</strong> (required).</li>
+          <li><strong>Sustainability details</strong> (optional): measures that apply only to this building, as opposed to the whole venue, such as a green roof. They appear on reports for events in this building.</li>
+        </ol>
+      </li>
+      <li>Click <strong>Save Building</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/new-building-form.png" alt="New Building form" loading="lazy"></button><figcaption>New Building form</figcaption></figure>
+
+    <!-- ===== Spaces ===== -->
+    <h2 id="add-spaces">Add bookable spaces</h2>
+    <p>There are two ways to add your venue's bookable spaces:</p>
+    <ol>
+      <li><a href="#spaces-manual">Manually, one at a time</a>.</li>
+      <li><a href="#spaces-batch">In bulk, by uploading a CSV or Excel file</a>.</li>
+    </ol>
+
+    <h3 id="spaces-manual">Option 1: Add spaces one at a time</h3>
+    <ol>
+      <li>Open the venue from <strong>Spaces</strong> and click the building that contains your space.</li>
+    </ol>
+    <figure><button type="button"><img src="images/building-in-venue.png" alt="Venue page: click a building to open it" loading="lazy"></button><figcaption>Venue page: click a building to open it</figcaption></figure>
+    <ol>
+      <li>Click <strong>Add Space +</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/add-space-button.png" alt="Building page: the Add Space + button" loading="lazy"></button><figcaption>Building page: the Add Space + button</figcaption></figure>
+    <p>The <strong>New Space</strong> window opens.</p>
+    <ol>
+      <li>Enter the space details:
+        <ol>
+          <li><strong>Space name</strong> (required).</li>
+          <li>Space area in square feet. Must be greater than 0.</li>
+        </ol>
+      </li>
+      <li>Click <strong>Save Space</strong>.</li>
+      <li>Repeat for every bookable space in the building.</li>
+    </ol>
+    <figure><button type="button"><img src="images/new-space-window.png" alt="New Space window" loading="lazy"></button><figcaption>New Space window</figcaption></figure>
+
+    <h3 id="spaces-batch">Option 2: Upload spaces in bulk</h3>
+    <ol>
+      <li><a href="#open-edit-venue">Open the Edit Venue page</a> for the venue that contains your spaces.</li>
+      <li>Click <strong>Upload Building Spaces</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/upload-spaces-button.png" alt="Edit Venue page: the Upload Building Spaces button" loading="lazy"></button><figcaption>Edit Venue page: the Upload Building Spaces button</figcaption></figure>
+    <ol>
+      <li>Select the file with your spaces. It must contain these columns (extra columns are fine):
+        <ol>
+          <li>Space name</li>
+          <li>Space area in sq ft, greater than 0</li>
+          <li>Building name, if your venue has more than one building</li>
+        </ol>
+      </li>
+      <li>Click <strong>Submit</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/upload-spaces-window.png" alt="Upload Building Spaces window" loading="lazy"></button><figcaption>Upload Building Spaces window</figcaption></figure>
+    <p>When the file is accepted, the column assignment window opens.</p>
+    <ol>
+      <li>Use the dropdowns to choose which spreadsheet columns hold the name, space size and building.</li>
+      <li>Click <strong>Upload with these columns</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/spaces-column-assignment.png" alt="Spaces column assignment window" loading="lazy"></button><figcaption>Spaces column assignment window</figcaption></figure>
+    <p>Envire saves this column assignment for your next spaces upload. To correct an upload later, see <a href="utility-data.html#fix-mapping">Fix a spreadsheet's column mapping</a>.</p>
+
+    <!-- ===== Providers ===== -->
+    <h2 id="add-provider">Add providers to your venue</h2>
+    <ol>
+      <li><a href="#open-edit-venue">Open the Edit Venue page</a> for your venue.</li>
+      <li>Click <strong>Add Provider +</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/add-provider-button.png" alt="Edit Venue page: the Add Provider + button" loading="lazy"></button><figcaption>Edit Venue page: the Add Provider + button</figcaption></figure>
+    <p>The <strong>New Provider</strong> page opens.</p>
+    <ol>
+      <li>Enter the provider name.</li>
+      <li>Select the provider type: electricity, gas, water or waste.</li>
+      <li>Enter the cost per unit the provider charges ($/kWh, $/therm, $/CCF or $/ton).
+        <ol>
+          <li>Not required to get started, but needed for the cost views.</li>
+          <li>You will find it on your monthly bill from the provider.</li>
+          <li>If the bill lists peak and off-peak rates, enter the average.</li>
+        </ol>
+      </li>
+      <li>Click <strong>Save Provider</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/new-provider-form.png" alt="New Provider form" loading="lazy"></button><figcaption>New Provider form</figcaption></figure>
+    <p>To edit a provider later, click its pencil icon on the Edit Venue page. The trash icon deletes it and removes its data from the venue's charts.</p>
+
+    <!-- ===== Meters ===== -->
+    <h2 id="add-meters">Add utility meters</h2>
+    <p>A provider needs at least one meter before you can upload its data.</p>
+    <ol>
+      <li>Open the provider's <strong>Edit Provider</strong> page (the pencil icon beside it on the Edit Venue page).</li>
+      <li>Click <strong>Add Meter +</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/add-meter-button.png" alt="Edit Provider page: the Add Meter + button" loading="lazy"></button><figcaption>Edit Provider page: the Add Meter + button</figcaption></figure>
+    <p>The <strong>New Meter</strong> window opens.</p>
+    <ol>
+      <li>Enter the meter details:
+        <ol>
+          <li><strong>Meter code</strong>: the meter ID or code printed on your monthly bill.</li>
+          <li><strong>Meter type</strong>, for example Grid Mix or Potable Water.</li>
+          <li><strong>Building</strong>: the building or buildings in your venue that this meter serves.</li>
+        </ol>
+      </li>
+      <li>Click <strong>Save Meter</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/new-meter-window.png" alt="New Meter window" loading="lazy"></button><figcaption>New Meter window</figcaption></figure>
+    <p>The window closes and the meter appears on the provider page.</p>
+    <ol>
+      <li>Click <strong>Save Provider</strong> to save the new meter.</li>
+    </ol>
+    <div class="note"><strong>Important:</strong> meters are not saved until you click <strong>Save Provider</strong>.</div>
+    <figure><button type="button"><img src="images/meter-listed.png" alt="Edit Provider page with the new meter listed" loading="lazy"></button><figcaption>Edit Provider page with the new meter listed</figcaption></figure>
+    <p>Your venue is now set up. Next, <a href="utility-data.html">add your utility data</a>.</p>
+
+    <footer>Envire user guide · Last updated December 2026</footer>
+  </main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

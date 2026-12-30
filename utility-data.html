@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add utility data · Envire user guide</title>
+<meta name="description" content="Upload utility statements as spreadsheets or PDF invoices, correct invoices and column mappings, and download metrics data.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+  <nav id="site-nav" aria-label="Guide"><noscript><a href="index.html">Envire user guide</a></noscript></nav>
+  <main>
+    <h1>Add utility data</h1>
+    <p class="lede">Once your venue, providers and meters are <a href="venue-setup.html">set up</a>, upload your utility usage as spreadsheets (.xlsx or .csv) or PDF invoices.</p>
+
+    <h2 id="before-you-start">Before you start</h2>
+    <p>Until you upload data, the Dashboard is empty.</p>
+    <figure><button type="button"><img src="images/dashboard-empty.png" alt="An empty Dashboard before any data is uploaded" loading="lazy"></button><figcaption>An empty Dashboard before any data is uploaded</figcaption></figure>
+    <p>Each upload accepts up to <strong>10 files</strong> of up to <strong>15 MB</strong> each, all for the same meter.</p>
+
+    <!-- ===== Spreadsheet ===== -->
+    <h2 id="upload-spreadsheet">Option 1: Upload an .xlsx or .csv file</h2>
+    <ol>
+      <li>Go to the <strong>Metrics</strong> tab.</li>
+      <li>Click <strong>Upload Statements</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/upload-statements-button.png" alt="Metrics page: the Upload Statements button" loading="lazy"></button><figcaption>Metrics page: the Upload Statements button</figcaption></figure>
+    <p>The <strong>Upload Statements</strong> window opens.</p>
+    <ol>
+      <li>Enter the statement details. Each list offers only options that match your venue; for example, if you choose Electricity, <strong>Provider</strong> shows only your electricity providers.
+        <ol>
+          <li><strong>Venue</strong>: filled in for you if you have only one venue. Otherwise, choose the venue the statement belongs to.</li>
+          <li><strong>Utility Type</strong> (required).</li>
+          <li><strong>Provider</strong> (required).</li>
+          <li><strong>Meter ID</strong> (required).</li>
+        </ol>
+      </li>
+      <li>Select the file or files to upload. All files must be for the same meter, and each must contain these columns (extra columns are fine):
+        <ol>
+          <li>Usage date: daily, start and end dates, or end date only.</li>
+          <li>Utility consumption.</li>
+          <li>Utility stream, if you want streams shown on your event sustainability reports.</li>
+        </ol>
+      </li>
+      <li>Click <strong>Submit</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/upload-statements-window.png" alt="Upload Statements window" loading="lazy"></button><figcaption>Upload Statements window</figcaption></figure>
+    <p>When the file is accepted, the column assignment window opens.</p>
+    <ol>
+      <li>Choose how your statement is organized from the <strong>Data type</strong> list.</li>
+    </ol>
+    <figure><button type="button"><img src="images/data-type.png" alt="Column assignment: the Data type list" loading="lazy"></button><figcaption>Column assignment: the Data type list</figcaption></figure>
+    <p>The <strong>Column Selection</strong> section appears for the data type you chose.</p>
+    <ol>
+      <li>Choose the column that holds each required part of the statement. A sample of your file is shown, with the chosen columns highlighted.</li>
+      <li>Choose the unit your utility is measured in from <strong>Unit type</strong>.</li>
+      <li>Click <strong>Upload with these columns</strong>.</li>
+    </ol>
+    <figure><button type="button"><img src="images/column-selection.png" alt="Column assignment: column and unit selection" loading="lazy"></button><figcaption>Column assignment: column and unit selection</figcaption></figure>
+    <p>Envire remembers these choices for your next upload to the same meter. Click <strong>Reset</strong> in the window to clear them.</p>
+
+    <h3 id="check-upload">Check your data</h3>
+    <p>After a successful upload, the data appears on the <strong>Metrics</strong> page for the matching utility type, provider, building, time frame and meter.</p>
+    <figure><button type="button"><img src="images/metrics-with-data.png" alt="Metrics page showing the uploaded data" loading="lazy"></button><figcaption>Metrics page showing the uploaded data</figcaption></figure>
+    <p>It also appears on the Dashboard for that time frame.</p>
+    <figure><button type="button"><img src="images/dashboard-with-data.png" alt="Dashboard showing the uploaded data" loading="lazy"></button><figcaption>Dashboard showing the uploaded data</figcaption></figure>
+
+    <h3 id="spreadsheet-tips">Spreadsheet tips</h3>
+    <ul>
+      <li>If dates run across the columns instead of down the rows, tick <strong>Try pivoting this spreadsheet from columns to rows</strong> before you submit.</li>
+      <li>Waste spreadsheets with a <strong>Waste Stream</strong> column and one column per month are detected automatically. Confirm the year and unit; a year in the filename (such as <code>Waste 2026.xlsx</code>) is filled in for you. Each month's total is spread evenly over its days, and Total or Average rows are ignored.</li>
+    </ul>
+
+    <!-- ===== PDF ===== -->
+    <h2 id="upload-pdf">Option 2: Upload a PDF invoice</h2>
+    <ol>
+      <li>Go to the <strong>Metrics</strong> tab and click <strong>Upload Statements</strong>.</li>
+      <li>Choose the <strong>Venue</strong> and <strong>Utility Type</strong>. PDFs do not need a provider or meter: you assign meters after the invoice is read.</li>
+      <li>Select the PDF file or files.</li>
+      <li>Click <strong>Submit</strong>.</li>
+      <li>Go to the <strong>Uploads</strong> page to follow the upload's status.</li>
+    </ol>
+    <p>Envire reads each invoice automatically. A single PDF can cover several meters. When it has been read, <a href="#correct-invoice">review it</a> before relying on the numbers.</p>
+
+    <h3 id="correct-invoice">Review and correct a PDF invoice</h3>
+    <ol>
+      <li>Go to <strong>Uploads</strong> and find the invoice. The <strong>Meters</strong> column lists the meters its saved lines use.</li>
+      <li>Click the eye icon (<strong>View parsed invoice info</strong>).</li>
+      <li>For each line, check the meter, unit, <strong>Start Date</strong>, <strong>End Date</strong> and total. Lines without a valid meter are not imported until you choose one.</li>
+      <li>If the invoice was read as a single day, enter the real billing period.</li>
+      <li>Set <strong>Count Boundary</strong> when consecutive bills share a date: <em>Start only</em> or <em>End only</em> counts the shared date once. <em>Both dates</em> is the default.</li>
+      <li>To add a charge Envire missed, click <strong>Add Line</strong> and enter its positive total. To remove a line you added, click <strong>Remove</strong>.</li>
+      <li>Click <strong>Apply Selection</strong>.</li>
+    </ol>
+    <p>Corrections are saved and shown again the next time you open the invoice. Existing uploads are not changed automatically: correct and apply each affected invoice.</p>
+
+    <!-- ===== Mapping ===== -->
+    <h2 id="fix-mapping">Fix a spreadsheet's column mapping</h2>
+    <p>If an uploaded spreadsheet put values in the wrong fields, correct it without uploading again. This works for metrics, events and spaces uploads.</p>
+    <ol>
+      <li>In <strong>Uploads</strong>, click the table icon (<strong>Edit source column mapping</strong>) on a processed CSV or XLSX upload.</li>
+      <li>Review the source columns and sample rows, and change the mapping.</li>
+      <li>Click <strong>Apply mapping</strong>. Envire reprocesses that upload and saves the mapping for future uploads.</li>
+    </ol>
+
+    <!-- ===== Download ===== -->
+    <h2 id="download-csv">Download metrics data</h2>
+    <ol>
+      <li>Go to <strong>Metrics</strong> and set the utility tab and filters.</li>
+      <li>Click <strong>Download CSV</strong>. The file contains the daily data shown.</li>
+    </ol>
+
+    <footer>Envire user guide · Last updated December 2026</footer>
+  </main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>
