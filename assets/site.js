@@ -15,7 +15,6 @@
     { file: 'venue-setup.html',     title: 'Set up your venue' },
     { file: 'utility-data.html',    title: 'Add utility data' },
     { file: 'events.html',          title: 'Events and reports' },
-    { file: 'admin.html',           title: 'Administration' },
     { file: 'troubleshooting.html', title: 'Troubleshooting' }
   ];
 
